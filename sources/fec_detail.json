@@ -1,6 +1,6 @@
 {
   "source": "OpenFEC API: schedules/schedule_b (itemized disbursements), schedules/schedule_a aggregates by_state, by_size, by_zip, by_occupation",
-  "retrieved_utc": "2026-11-24T21:30:41Z",
+  "retrieved_utc": "2026-12-02T08:28:16Z",
   "cycle": 2026,
   "coverage_through": "2026-10-14",
   "in_district_zip_prefixes": [
@@ -219,11 +219,11 @@
             "category": "Polling and research"
           },
           {
-            "vendor": "NGP VAN",
+            "vendor": "NGP VAN INC.",
             "city": "AUSTIN",
             "state": "TX",
-            "amount": 31749.04,
-            "items": 5,
+            "amount": 33482.44,
+            "items": 7,
             "category": "Office and administrative"
           }
         ],
@@ -626,9 +626,9 @@
             "count": 604
           }
         ],
-        "zip_total": 3314917.67,
+        "zip_total": 3313917.67,
         "in_district_amount": 174608.83,
-        "zips": 1241,
+        "zips": 1238,
         "top_zips": [
           {
             "zip": "10023",
