@@ -1,8 +1,8 @@
 {
   "source": "OpenFEC API: schedules/schedule_b (itemized disbursements), schedules/schedule_a aggregates by_state, by_size, by_zip, by_occupation",
-  "retrieved_utc": "2026-12-02T08:28:16Z",
+  "retrieved_utc": "2026-12-04T15:55:57Z",
   "cycle": 2026,
-  "coverage_through": "2026-10-14",
+  "coverage_through": "2026-11-23",
   "in_district_zip_prefixes": [
     "180",
     "181",
@@ -351,7 +351,7 @@
         ]
       },
       "contributions": {
-        "itemized_total": 3314917.67,
+        "itemized_total": 3313917.67,
         "by_state": [
           {
             "state": "NY",
@@ -360,13 +360,13 @@
           },
           {
             "state": "CA",
-            "amount": 628041.08,
+            "amount": 627291.08,
             "count": 788
           },
           {
             "state": "PA",
-            "amount": 564404.18,
-            "count": 1465
+            "amount": 565404.18,
+            "count": 1466
           },
           {
             "state": "MA",
@@ -415,8 +415,8 @@
           },
           {
             "state": "NJ",
-            "amount": 57348.38,
-            "count": 113
+            "amount": 57098.38,
+            "count": 112
           },
           {
             "state": "CO",
@@ -425,8 +425,8 @@
           },
           {
             "state": "OR",
-            "amount": 48849.0,
-            "count": 75
+            "amount": 47849.0,
+            "count": 74
           },
           {
             "state": "KY",
@@ -598,7 +598,7 @@
           {
             "size": 0,
             "label": "$200 or less",
-            "amount": 1307650.25,
+            "amount": 1408759.14,
             "count": null
           },
           {
@@ -616,8 +616,8 @@
           {
             "size": 1000,
             "label": "$1,000 to $1,999.99",
-            "amount": 579078.24,
-            "count": 516
+            "amount": 578078.24,
+            "count": 515
           },
           {
             "size": 2000,
@@ -684,23 +684,23 @@
         "by_occupation": [
           {
             "occupation": "NOT EMPLOYED",
-            "amount": 986779.11,
-            "count": 2331
+            "amount": 988601.85,
+            "count": 2319
           },
           {
             "occupation": "RETIRED",
-            "amount": 383313.5,
-            "count": 414
+            "amount": 385567.96,
+            "count": 436
           },
           {
             "occupation": "NO EMPLOYER",
-            "amount": 314372.07,
-            "count": 439
+            "amount": 314385.47,
+            "count": 432
           },
           {
             "occupation": "ATTORNEY",
-            "amount": 142362.23,
-            "count": 167
+            "amount": 140362.23,
+            "count": 165
           },
           {
             "occupation": "CEO",
@@ -1362,7 +1362,7 @@
           {
             "size": 0,
             "label": "$200 or less",
-            "amount": 896778.44,
+            "amount": 929519.58,
             "count": null
           },
           {
