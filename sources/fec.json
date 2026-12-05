@@ -1,7 +1,7 @@
 {
   "source": "FEC / OpenFEC API",
   "url": "https://www.fec.gov/data/elections/house/PA/07/2026/",
-  "retrieved_utc": "2026-12-04T15:54:09Z",
+  "retrieved_utc": "2026-12-05T12:41:59Z",
   "cycle": 2026,
   "coverage_through": "2026-11-23",
   "candidates": [
@@ -607,6 +607,15 @@
       "support_oppose": "O",
       "amount": 5779.12,
       "filings": 11,
+      "target_candidate": "Ryan Mackenzie"
+    },
+    {
+      "committee_id": "C00004036",
+      "committee": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+      "target_candidate_id": "H8PA15195",
+      "support_oppose": "O",
+      "amount": 5125.0,
+      "filings": 1,
       "target_candidate": "Ryan Mackenzie"
     },
     {
@@ -2555,6 +2564,20 @@
       "payee_state": "DC",
       "amount": 5432.97,
       "date": "2026-09-30"
+    },
+    {
+      "committee_id": "C00004036",
+      "committee": "SEIU COPE (SERVICE EMPLOYEES INTERNATIONAL UNION COMMITTEE ON POLITICAL EDUCATION)",
+      "target_candidate_id": "H8PA15195",
+      "target_candidate": "Ryan Mackenzie",
+      "support_oppose": "O",
+      "description": "ESTIMATED COST - DIGITAL ADVERTISING",
+      "category": "Digital advertising",
+      "payee": "VAN NESS CREATIVE STRATEGIES",
+      "payee_city": "MELVILLE",
+      "payee_state": "NY",
+      "amount": 5125.0,
+      "date": "2026-09-23"
     },
     {
       "committee_id": "C00800995",
