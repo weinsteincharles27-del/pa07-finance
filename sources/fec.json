@@ -1,7 +1,7 @@
 {
   "source": "FEC / OpenFEC API",
   "url": "https://www.fec.gov/data/elections/house/PA/07/2026/",
-  "retrieved_utc": "2026-12-09T17:53:26Z",
+  "retrieved_utc": "2026-12-11T00:00:16Z",
   "cycle": 2026,
   "coverage_through": "2026-11-23",
   "candidates": [
@@ -871,6 +871,24 @@
       "target_candidate": "Bob Brooks"
     },
     {
+      "committee_id": "C00172361",
+      "committee": "PENNSYLVANIA PRO-LIFE FEDERATION PAC",
+      "target_candidate_id": "H6PA07188",
+      "support_oppose": "O",
+      "amount": 96.97,
+      "filings": 2,
+      "target_candidate": "Bob Brooks"
+    },
+    {
+      "committee_id": "C00172361",
+      "committee": "PENNSYLVANIA PRO-LIFE FEDERATION PAC",
+      "target_candidate_id": "H8PA15195",
+      "support_oppose": "S",
+      "amount": 96.97,
+      "filings": 2,
+      "target_candidate": "Ryan Mackenzie"
+    },
+    {
       "committee_id": "C00776419",
       "committee": "THE PEOPLE UNITED PAC",
       "target_candidate_id": "H6PA07188",
@@ -887,24 +905,6 @@
       "amount": 29.08,
       "filings": 1,
       "target_candidate": "Bob Brooks"
-    },
-    {
-      "committee_id": "C00172361",
-      "committee": "PENNSYLVANIA PRO-LIFE FEDERATION PAC",
-      "target_candidate_id": "H6PA07188",
-      "support_oppose": "O",
-      "amount": 22.94,
-      "filings": 1,
-      "target_candidate": "Bob Brooks"
-    },
-    {
-      "committee_id": "C00172361",
-      "committee": "PENNSYLVANIA PRO-LIFE FEDERATION PAC",
-      "target_candidate_id": "H8PA15195",
-      "support_oppose": "S",
-      "amount": 22.94,
-      "filings": 1,
-      "target_candidate": "Ryan Mackenzie"
     }
   ],
   "outside_itemized": [
@@ -4869,6 +4869,34 @@
       "payee_state": "CA",
       "amount": 76.42,
       "date": "2025-09-29"
+    },
+    {
+      "committee_id": "C00172361",
+      "committee": "PENNSYLVANIA PRO-LIFE FEDERATION PAC",
+      "target_candidate_id": "H6PA07188",
+      "target_candidate": "Bob Brooks",
+      "support_oppose": "O",
+      "description": "DESIGN & PRINTING FOR 2026 FALL GENERAL ELECTION VOTERS GUIDE",
+      "category": "Mail and print",
+      "payee": "ERDMAN ADVERTISING, MARKETING & DESIGN",
+      "payee_city": "MILLERSBURG",
+      "payee_state": "PA",
+      "amount": 74.03,
+      "date": "2026-10-05"
+    },
+    {
+      "committee_id": "C00172361",
+      "committee": "PENNSYLVANIA PRO-LIFE FEDERATION PAC",
+      "target_candidate_id": "H8PA15195",
+      "target_candidate": "Ryan Mackenzie",
+      "support_oppose": "S",
+      "description": "DESIGN & PRINTING FOR 2026 FALL GENERAL ELECTION VOTERS GUIDE",
+      "category": "Mail and print",
+      "payee": "ERDMAN ADVERTISING, MARKETING & DESIGN",
+      "payee_city": "MILLERSBURG",
+      "payee_state": "PA",
+      "amount": 74.03,
+      "date": "2026-10-05"
     },
     {
       "committee_id": "C00489799",
