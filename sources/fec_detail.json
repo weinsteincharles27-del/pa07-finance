@@ -1,6 +1,6 @@
 {
   "source": "OpenFEC API: schedules/schedule_b (itemized disbursements), schedules/schedule_a aggregates by_state, by_size, by_zip, by_occupation",
-  "retrieved_utc": "2026-12-04T15:55:57Z",
+  "retrieved_utc": "2026-12-12T06:54:01Z",
   "cycle": 2026,
   "coverage_through": "2026-11-23",
   "in_district_zip_prefixes": [
@@ -750,58 +750,63 @@
       "candidate": "Ryan Mackenzie",
       "party": "REP",
       "spending": {
-        "itemized_total": 3053937.77,
-        "items": 1632,
+        "itemized_total": 4286220.74,
+        "items": 1731,
         "by_category": [
           {
-            "category": "Fundraising",
-            "amount": 1205910.95,
-            "items": 617
+            "category": "Print and radio advertising",
+            "amount": 2120854.0,
+            "items": 11
           },
           {
-            "category": "Print and radio advertising",
-            "amount": 1090470.0,
-            "items": 7
+            "category": "Fundraising",
+            "amount": 1238826.35,
+            "items": 638
           },
           {
             "category": "Consulting",
-            "amount": 136243.0,
-            "items": 61
+            "amount": 153743.0,
+            "items": 66
           },
           {
             "category": "Polling and research",
-            "amount": 125356.7,
-            "items": 26
+            "amount": 140064.85,
+            "items": 29
           },
           {
             "category": "Office and administrative",
-            "amount": 118936.76,
-            "items": 304
+            "amount": 122028.85,
+            "items": 321
           },
           {
-            "category": "Events and meals",
-            "amount": 76784.38,
-            "items": 205
-          },
-          {
-            "category": "Mail and printing",
-            "amount": 75634.42,
-            "items": 164
-          },
-          {
-            "category": "Media production",
-            "amount": 57000.0,
+            "category": "Digital advertising",
+            "amount": 109173.06,
             "items": 8
           },
           {
+            "category": "Mail and printing",
+            "amount": 82178.71,
+            "items": 184
+          },
+          {
+            "category": "Events and meals",
+            "amount": 79231.34,
+            "items": 213
+          },
+          {
+            "category": "Media production",
+            "amount": 74750.0,
+            "items": 10
+          },
+          {
             "category": "Refunds",
-            "amount": 47528.85,
-            "items": 75
+            "amount": 57360.15,
+            "items": 86
           },
           {
             "category": "Travel",
-            "amount": 45050.98,
-            "items": 118
+            "amount": 46820.12,
+            "items": 123
           },
           {
             "category": "Contributions and donations",
@@ -812,11 +817,6 @@
             "category": "Signs and merchandise",
             "amount": 27664.07,
             "items": 22
-          },
-          {
-            "category": "Digital advertising",
-            "amount": 13831.42,
-            "items": 5
           },
           {
             "category": "Staff and payroll",
@@ -839,16 +839,16 @@
             "vendor": "AMERICAN MEDIA & ADVOCACY GROUP",
             "city": "ALEXANDRIA",
             "state": "VA",
-            "amount": 1085470.0,
-            "items": 2,
+            "amount": 2182854.0,
+            "items": 6,
             "category": "Print and radio advertising"
           },
           {
             "vendor": "FRONTLINE STRATEGIES",
             "city": "ELGIN",
             "state": "IL",
-            "amount": 387354.87,
-            "items": 125,
+            "amount": 399482.2,
+            "items": 129,
             "category": "Fundraising"
           },
           {
@@ -863,33 +863,57 @@
             "vendor": "CHRISTY CONSULTING LLC",
             "city": "PHILADELPHIA",
             "state": "PA",
-            "amount": 145450.56,
-            "items": 30,
-            "category": "Fundraising"
-          },
-          {
-            "vendor": "FULFILLMENT SOLUTIONS INC.",
-            "city": "STERLING",
-            "state": "VA",
-            "amount": 99816.81,
-            "items": 42,
+            "amount": 152494.91,
+            "items": 31,
             "category": "Fundraising"
           },
           {
             "vendor": "PATHFINDER COMMUNICATIONS, LLC",
             "city": "BERWYN",
             "state": "PA",
-            "amount": 87194.5,
-            "items": 23,
+            "amount": 118536.14,
+            "items": 26,
             "category": "Consulting"
+          },
+          {
+            "vendor": "FULFILLMENT SOLUTIONS INC.",
+            "city": "STERLING",
+            "state": "VA",
+            "amount": 102055.19,
+            "items": 44,
+            "category": "Fundraising"
           },
           {
             "vendor": "THE TARRANCE GROUP",
             "city": "ALEXANDRIA",
             "state": "VA",
-            "amount": 72085.0,
-            "items": 4,
+            "amount": 86619.5,
+            "items": 5,
             "category": "Polling and research"
+          },
+          {
+            "vendor": "RED ELEPHANT",
+            "city": "PONTE VEDRA BEACH",
+            "state": "FL",
+            "amount": 72250.0,
+            "items": 6,
+            "category": "Media production"
+          },
+          {
+            "vendor": "WELLER, ANDRES",
+            "city": "EMMAUS",
+            "state": "PA",
+            "amount": 70514.46,
+            "items": 36,
+            "category": "Consulting"
+          },
+          {
+            "vendor": "ELITE CONSULTING",
+            "city": "WASHINGTON",
+            "state": "DC",
+            "amount": 68363.18,
+            "items": 17,
+            "category": "Fundraising"
           },
           {
             "vendor": "DIRECT MAIL FUNDRAISING LLC",
@@ -900,28 +924,12 @@
             "category": "Fundraising"
           },
           {
-            "vendor": "ELITE CONSULTING",
-            "city": "WASHINGTON",
-            "state": "DC",
-            "amount": 65363.18,
-            "items": 16,
+            "vendor": "WINRED TECHNICAL SERVICES, LLC",
+            "city": "CHEYENNE",
+            "state": "WY",
+            "amount": 50935.99,
+            "items": 96,
             "category": "Fundraising"
-          },
-          {
-            "vendor": "WELLER, ANDRES",
-            "city": "TEMPE",
-            "state": "AZ",
-            "amount": 64548.52,
-            "items": 34,
-            "category": "Consulting"
-          },
-          {
-            "vendor": "RED ELEPHANT",
-            "city": "PONTE VEDRA BEACH",
-            "state": "FL",
-            "amount": 54500.0,
-            "items": 4,
-            "category": "Media production"
           },
           {
             "vendor": "GRASSROOTS TARGETING",
@@ -932,55 +940,47 @@
             "category": "Polling and research"
           },
           {
-            "vendor": "WINRED TECHNICAL SERVICES, LLC",
-            "city": "CHEYENNE",
-            "state": "WY",
-            "amount": 48962.56,
-            "items": 94,
-            "category": "Fundraising"
-          },
-          {
             "vendor": "RIGHTWAY COMPLIANCE LLC",
             "city": "HARRISBURG",
             "state": "PA",
-            "amount": 42629.84,
-            "items": 21,
+            "amount": 44634.52,
+            "items": 22,
             "category": "Office and administrative"
           },
           {
             "vendor": "ONPOINT DATA STRATEGY LLC",
             "city": "ASHBURN",
             "state": "VA",
-            "amount": 31994.28,
-            "items": 25,
+            "amount": 32529.06,
+            "items": 27,
             "category": "Fundraising"
           }
         ],
         "by_vendor_state": [
           {
             "state": "VA",
-            "amount": 1540515.23,
-            "items": 267
+            "amount": 2655380.54,
+            "items": 278
           },
           {
             "state": "PA",
-            "amount": 564220.82,
-            "items": 547
+            "amount": 628427.44,
+            "items": 583
           },
           {
             "state": "IL",
-            "amount": 389993.24,
-            "items": 133
+            "amount": 402120.57,
+            "items": 137
           },
           {
             "state": "DC",
-            "amount": 299910.11,
-            "items": 107
+            "amount": 303789.88,
+            "items": 112
           },
           {
             "state": "FL",
-            "amount": 64355.75,
-            "items": 21
+            "amount": 82401.33,
+            "items": 32
           },
           {
             "state": "NY",
@@ -988,44 +988,49 @@
             "items": 20
           },
           {
-            "state": "AZ",
-            "amount": 23219.94,
-            "items": 43
-          },
-          {
             "state": "MA",
-            "amount": 20617.35,
-            "items": 90
+            "amount": 25006.52,
+            "items": 105
           },
           {
-            "state": "GA",
-            "amount": 20016.52,
-            "items": 57
+            "state": "AZ",
+            "amount": 23334.3,
+            "items": 44
           },
           {
             "state": "TX",
-            "amount": 19103.25,
-            "items": 80
+            "amount": 22851.77,
+            "items": 84
+          },
+          {
+            "state": "GA",
+            "amount": 20493.52,
+            "items": 58
           },
           {
             "state": "CA",
-            "amount": 17352.49,
-            "items": 77
+            "amount": 17458.47,
+            "items": 79
           },
           {
             "state": "WY",
-            "amount": 14794.7,
-            "items": 35
+            "amount": 16768.13,
+            "items": 37
           },
           {
             "state": "DE",
-            "amount": 14663.85,
-            "items": 13
+            "amount": 15847.3,
+            "items": 14
           },
           {
             "state": "WA",
             "amount": 8322.33,
             "items": 34
+          },
+          {
+            "state": "MO",
+            "amount": 7000.0,
+            "items": 1
           },
           {
             "state": "AR",
@@ -1044,8 +1049,8 @@
           },
           {
             "state": "MD",
-            "amount": 2155.42,
-            "items": 13
+            "amount": 2268.99,
+            "items": 14
           },
           {
             "state": "MT",
@@ -1073,14 +1078,14 @@
             "items": 1
           },
           {
+            "state": "LA",
+            "amount": 291.11,
+            "items": 20
+          },
+          {
             "state": "KS",
             "amount": 287.56,
             "items": 5
-          },
-          {
-            "state": "LA",
-            "amount": 248.3,
-            "items": 17
           },
           {
             "state": "CO",
@@ -1096,126 +1101,131 @@
             "state": "MI",
             "amount": 125.25,
             "items": 8
+          },
+          {
+            "state": "?",
+            "amount": 10.07,
+            "items": 1
           }
         ]
       },
       "contributions": {
-        "itemized_total": 3421671.03,
+        "itemized_total": 3524193.69,
         "by_state": [
           {
             "state": "PA",
-            "amount": 896949.97,
-            "count": 1661
+            "amount": 914561.9,
+            "count": 1742
           },
           {
             "state": "FL",
-            "amount": 538397.18,
-            "count": 2459
+            "amount": 550095.5,
+            "count": 2500
           },
           {
             "state": "TX",
-            "amount": 410620.57,
-            "count": 2474
+            "amount": 439166.32,
+            "count": 2527
           },
           {
             "state": "NY",
-            "amount": 284655.59,
-            "count": 474
+            "amount": 290457.09,
+            "count": 481
           },
           {
             "state": "CA",
-            "amount": 222362.66,
-            "count": 1611
+            "amount": 227709.85,
+            "count": 1635
           },
           {
             "state": "LA",
-            "amount": 98679.5,
-            "count": 258
+            "amount": 101071.67,
+            "count": 260
           },
           {
             "state": "IL",
-            "amount": 97058.22,
-            "count": 491
+            "amount": 98458.31,
+            "count": 501
           },
           {
             "state": "VA",
-            "amount": 89890.12,
-            "count": 513
+            "amount": 90186.95,
+            "count": 518
           },
           {
             "state": "MA",
-            "amount": 64312.26,
-            "count": 87
-          },
-          {
-            "state": "MN",
-            "amount": 55419.65,
-            "count": 184
+            "amount": 65070.64,
+            "count": 97
           },
           {
             "state": "TN",
-            "amount": 54635.87,
-            "count": 292
+            "amount": 56358.69,
+            "count": 301
+          },
+          {
+            "state": "MN",
+            "amount": 55424.65,
+            "count": 185
           },
           {
             "state": "CO",
-            "amount": 53345.46,
-            "count": 246
-          },
-          {
-            "state": "CT",
-            "amount": 48686.35,
-            "count": 111
+            "amount": 53583.09,
+            "count": 254
           },
           {
             "state": "MI",
-            "amount": 46439.92,
-            "count": 355
+            "amount": 49721.03,
+            "count": 370
+          },
+          {
+            "state": "CT",
+            "amount": 48866.35,
+            "count": 112
           },
           {
             "state": "OH",
-            "amount": 44725.11,
-            "count": 309
-          },
-          {
-            "state": "NV",
-            "amount": 35413.77,
-            "count": 121
+            "amount": 46523.86,
+            "count": 312
           },
           {
             "state": "MO",
-            "amount": 34635.88,
-            "count": 84
+            "amount": 40514.3,
+            "count": 87
+          },
+          {
+            "state": "NV",
+            "amount": 38755.49,
+            "count": 126
           },
           {
             "state": "AR",
-            "amount": 34553.01,
-            "count": 123
+            "amount": 34601.18,
+            "count": 125
           },
           {
             "state": "DC",
-            "amount": 27797.22,
-            "count": 23
-          },
-          {
-            "state": "AZ",
-            "amount": 24583.41,
-            "count": 261
+            "amount": 28922.22,
+            "count": 25
           },
           {
             "state": "GA",
-            "amount": 24441.03,
-            "count": 284
+            "amount": 24619.33,
+            "count": 298
+          },
+          {
+            "state": "AZ",
+            "amount": 24607.56,
+            "count": 263
           },
           {
             "state": "NJ",
-            "amount": 23841.44,
-            "count": 261
+            "amount": 24131.5,
+            "count": 271
           },
           {
             "state": "MD",
-            "amount": 21982.11,
-            "count": 50
+            "amount": 23004.61,
+            "count": 52
           },
           {
             "state": "PR",
@@ -1229,8 +1239,8 @@
           },
           {
             "state": "ID",
-            "amount": 18791.46,
-            "count": 74
+            "amount": 18811.71,
+            "count": 75
           },
           {
             "state": "WI",
@@ -1238,9 +1248,24 @@
             "count": 91
           },
           {
+            "state": "AL",
+            "amount": 15683.72,
+            "count": 162
+          },
+          {
+            "state": "WY",
+            "amount": 12163.8,
+            "count": 9
+          },
+          {
+            "state": "UT",
+            "amount": 11657.2,
+            "count": 225
+          },
+          {
             "state": "SC",
-            "amount": 11557.94,
-            "count": 476
+            "amount": 11613.14,
+            "count": 482
           },
           {
             "state": "NH",
@@ -1248,39 +1273,24 @@
             "count": 6
           },
           {
-            "state": "UT",
-            "amount": 11202.04,
-            "count": 216
-          },
-          {
-            "state": "WY",
-            "amount": 10726.3,
-            "count": 8
-          },
-          {
-            "state": "AL",
-            "amount": 10683.72,
-            "count": 158
-          },
-          {
             "state": "IN",
-            "amount": 10265.41,
-            "count": 266
+            "amount": 10365.41,
+            "count": 267
           },
           {
             "state": "NE",
-            "amount": 7000.0,
-            "count": 2
+            "amount": 7035.0,
+            "count": 3
           },
           {
             "state": "MS",
-            "amount": 6375.74,
-            "count": 356
+            "amount": 6479.84,
+            "count": 357
           },
           {
             "state": "NC",
-            "amount": 5016.71,
-            "count": 195
+            "amount": 5146.45,
+            "count": 198
           },
           {
             "state": "NM",
@@ -1294,13 +1304,18 @@
           },
           {
             "state": "KS",
-            "amount": 3939.78,
-            "count": 217
+            "amount": 4104.81,
+            "count": 227
           },
           {
             "state": "OK",
-            "amount": 2514.69,
-            "count": 116
+            "amount": 2549.69,
+            "count": 117
+          },
+          {
+            "state": "IA",
+            "amount": 2526.63,
+            "count": 65
           },
           {
             "state": "SD",
@@ -1309,13 +1324,13 @@
           },
           {
             "state": "ND",
-            "amount": 2040.75,
-            "count": 8
+            "amount": 2050.75,
+            "count": 9
           },
           {
             "state": "WV",
-            "amount": 1582.38,
-            "count": 25
+            "amount": 1796.39,
+            "count": 32
           },
           {
             "state": "DE",
@@ -1324,33 +1339,28 @@
           },
           {
             "state": "OR",
-            "amount": 1289.45,
-            "count": 57
+            "amount": 1314.45,
+            "count": 58
           },
           {
             "state": "RI",
-            "amount": 1156.15,
-            "count": 4
+            "amount": 1208.2,
+            "count": 5
           },
           {
             "state": "KY",
-            "amount": 1154.58,
-            "count": 103
-          },
-          {
-            "state": "IA",
-            "amount": 1101.63,
-            "count": 62
+            "amount": 1198.57,
+            "count": 105
           },
           {
             "state": "HI",
-            "amount": 965.69,
-            "count": 42
+            "amount": 1184.93,
+            "count": 44
           },
           {
             "state": "ME",
-            "amount": 905.23,
-            "count": 230
+            "amount": 915.83,
+            "count": 235
           },
           {
             "state": "AK",
@@ -1362,62 +1372,62 @@
           {
             "size": 0,
             "label": "$200 or less",
-            "amount": 929519.58,
+            "amount": 939923.41,
             "count": null
           },
           {
             "size": 200,
             "label": "$200.01 to $499.99",
-            "amount": 130682.08,
-            "count": 477
+            "amount": 135092.27,
+            "count": 494
           },
           {
             "size": 500,
             "label": "$500 to $999.99",
-            "amount": 278949.35,
-            "count": 499
+            "amount": 289001.72,
+            "count": 515
           },
           {
             "size": 1000,
             "label": "$1,000 to $1,999.99",
-            "amount": 672998.5,
-            "count": 550
+            "amount": 695018.51,
+            "count": 568
           },
           {
             "size": 2000,
             "label": "$2,000 and over",
-            "amount": 2108649.54,
-            "count": 704
+            "amount": 2164285.8,
+            "count": 723
           }
         ],
-        "zip_total": 3421671.03,
-        "in_district_amount": 518803.97,
-        "zips": 1267,
+        "zip_total": 3524193.69,
+        "in_district_amount": 530237.21,
+        "zips": 1300,
         "top_zips": [
           {
             "zip": "33480",
-            "amount": 116653.76,
-            "count": 345
+            "amount": 116697.72,
+            "count": 355
           },
           {
             "zip": "18104",
-            "amount": 80551.37,
-            "count": 195
+            "amount": 82358.75,
+            "count": 204
           },
           {
             "zip": "18103",
-            "amount": 72906.37,
-            "count": 99
+            "amount": 73166.37,
+            "count": 101
           },
           {
             "zip": "75225",
-            "amount": 48572.46,
-            "count": 35
+            "amount": 52072.46,
+            "count": 36
           },
           {
             "zip": "18015",
-            "amount": 42505.59,
-            "count": 45
+            "amount": 42705.59,
+            "count": 46
           },
           {
             "zip": "18045",
@@ -1426,8 +1436,8 @@
           },
           {
             "zip": "32963",
-            "amount": 31992.07,
-            "count": 18
+            "amount": 33380.96,
+            "count": 19
           },
           {
             "zip": "33139",
@@ -1441,55 +1451,55 @@
           },
           {
             "zip": "18055",
-            "amount": 24670.58,
-            "count": 38
+            "amount": 24745.58,
+            "count": 40
           }
         ],
         "by_occupation": [
           {
             "occupation": "RETIRED",
-            "amount": 906181.19,
-            "count": 12846
+            "amount": 944094.29,
+            "count": 13124
           },
           {
             "occupation": "CEO",
-            "amount": 350682.71,
-            "count": 305
+            "amount": 362789.04,
+            "count": 313
           },
           {
             "occupation": "OWNER",
-            "amount": 188470.86,
-            "count": 164
+            "amount": 191651.0,
+            "count": 168
           },
           {
             "occupation": "PRESIDENT",
-            "amount": 147462.8,
-            "count": 107
+            "amount": 151351.73,
+            "count": 111
           },
           {
             "occupation": "CHAIRMAN",
-            "amount": 137538.43,
-            "count": 80
+            "amount": 144175.33,
+            "count": 84
           },
           {
             "occupation": "EXECUTIVE",
-            "amount": 114478.28,
-            "count": 81
+            "amount": 120415.78,
+            "count": 84
           },
           {
             "occupation": "FOUNDER",
-            "amount": 111865.8,
-            "count": 53
+            "amount": 112986.94,
+            "count": 55
           },
           {
             "occupation": "ATTORNEY",
-            "amount": 94035.73,
-            "count": 88
+            "amount": 94421.38,
+            "count": 92
           },
           {
             "occupation": "HOMEMAKER",
-            "amount": 85274.84,
-            "count": 53
+            "amount": 86244.84,
+            "count": 55
           },
           {
             "occupation": "INVESTOR",
