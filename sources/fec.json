@@ -1,7 +1,7 @@
 {
   "source": "FEC / OpenFEC API",
   "url": "https://www.fec.gov/data/elections/house/PA/07/2026/",
-  "retrieved_utc": "2026-12-12T06:52:26Z",
+  "retrieved_utc": "2026-12-15T12:15:49Z",
   "cycle": 2026,
   "coverage_through": "2026-11-23",
   "candidates": [
@@ -437,6 +437,15 @@
       "amount": 50000.0,
       "filings": 2,
       "target_candidate": "Ryan Mackenzie"
+    },
+    {
+      "committee_id": "C00892471",
+      "committee": "MAGA INC.",
+      "target_candidate_id": "H6PA07188",
+      "support_oppose": "O",
+      "amount": 49322.2,
+      "filings": 1,
+      "target_candidate": "Bob Brooks"
     },
     {
       "committee_id": "C00606962",
@@ -1467,6 +1476,20 @@
       "payee_state": "PA",
       "amount": 50500.0,
       "date": "2026-05-07"
+    },
+    {
+      "committee_id": "C00892471",
+      "committee": "MAGA INC.",
+      "target_candidate_id": "H6PA07188",
+      "target_candidate": "Bob Brooks",
+      "support_oppose": "O",
+      "description": "DIGITAL ADVERTISING",
+      "category": "Digital advertising",
+      "payee": "MOMENTUM DIGITAL STRATEGY, LLC",
+      "payee_city": "RICHMOND",
+      "payee_state": "VA",
+      "amount": 49322.2,
+      "date": "2026-10-08"
     },
     {
       "committee_id": "C00879510",
